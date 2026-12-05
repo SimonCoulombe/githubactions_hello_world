@@ -126,26 +126,26 @@ recent_wells %>%
     ## # A tibble: 20 × 114
     ##    well_tag_number identification_plate_number well_identifica… well_status_code
     ##              <dbl>                       <dbl> <chr>            <chr>           
-    ##  1          138050                          NA Side of Casing   NEW             
-    ##  2          138051                       37394 Unknown          CLOSURE         
-    ##  3          138052                       37395 Unknown          CLOSURE         
-    ##  4          138053                       72214 Well Head        NEW             
-    ##  5          138054                       72232 Well Head        NEW             
-    ##  6          138055                       83272 <NA>             NEW             
-    ##  7          138056                       72213 Well Head        NEW             
-    ##  8          138057                       72171 Unknown          NEW             
-    ##  9          138058                       72228 Well Head        NEW             
-    ## 10          138059                       72229 Well Head        NEW             
-    ## 11          138060                       78789 Side of casing   NEW             
-    ## 12          138061                       78793 Side of Casing   NEW             
-    ## 13          138062                       78794 Side of Casing   NEW             
-    ## 14          138063                       78795 Side of Casing   NEW             
-    ## 15          138064                       82646 To be Installed  NEW             
-    ## 16          138065                       79494 <NA>             NEW             
-    ## 17          138066                       78796 Side of Casing   NEW             
-    ## 18          138067                       79824 <NA>             NEW             
-    ## 19          138068                       41841 <NA>             NEW             
-    ## 20          138069                       37600 <NA>             NEW             
+    ##  1          138074                       24919 casing stick up  NEW             
+    ##  2          138075                       76792 clamped to casi… NEW             
+    ##  3          138076                          NA <NA>             NEW             
+    ##  4          138077                       76790 clamped to casi… NEW             
+    ##  5          138078                          NA <NA>             NEW             
+    ##  6          138079                       76793 clamped to casi… NEW             
+    ##  7          138080                       83281 <NA>             NEW             
+    ##  8          138081                       76798 clamped to casi… NEW             
+    ##  9          138082                          NA <NA>             NEW             
+    ## 10          138083                          NA <NA>             NEW             
+    ## 11          138084                       76781 clamped to casi… NEW             
+    ## 12          138085                       20671 <NA>             NEW             
+    ## 13          138086                       82657 <NA>             NEW             
+    ## 14          138087                       26968 <NA>             NEW             
+    ## 15          138088                       82658 <NA>             NEW             
+    ## 16          138089                       82659 <NA>             NEW             
+    ## 17          138090                       82660 <NA>             NEW             
+    ## 18          138091                       82661 <NA>             NEW             
+    ## 19          138092                       83287 <NA>             NEW             
+    ## 20          138093                       83288 <NA>             NEW             
     ## # … with 110 more variables: well_class_code <chr>, well_subclass <chr>,
     ## #   licenced_status_code <chr>, intended_water_use_code <chr>,
     ## #   observation_well_number <chr>, obs_well_status_code <chr>,
