@@ -126,26 +126,26 @@ recent_wells %>%
     ## # A tibble: 20 × 114
     ##    well_tag_number identification_plate_number well_identifica… well_status_code
     ##              <dbl>                       <dbl> <chr>            <chr>           
-    ##  1          138103                       82677 <NA>             NEW             
-    ##  2          138104                       82672 To Be Installed  NEW             
-    ##  3          138105                          NA <NA>             NEW             
-    ##  4          138106                       82679 <NA>             NEW             
-    ##  5          138107                          NA <NA>             NEW             
-    ##  6          138108                          NA <NA>             NEW             
-    ##  7          138109                       82673 <NA>             NEW             
-    ##  8          138110                       23096 <NA>             NEW             
-    ##  9          138111                          NA <NA>             NEW             
-    ## 10          138112                          NA <NA>             NEW             
-    ## 11          138113                          NA <NA>             NEW             
-    ## 12          138114                          NA <NA>             NEW             
-    ## 13          138115                       82683 <NA>             NEW             
-    ## 14          138116                          NA <NA>             NEW             
-    ## 15          138117                          NA <NA>             NEW             
-    ## 16          138118                       82687 <NA>             NEW             
-    ## 17          138119                          NA <NA>             NEW             
-    ## 18          138120                          NA <NA>             NEW             
-    ## 19          138121                          NA <NA>             NEW             
-    ## 20          138122                          NA <NA>             NEW             
+    ##  1          138131                       82698 <NA>             NEW             
+    ##  2          138132                          NA <NA>             NEW             
+    ##  3          138133                       82694 <NA>             NEW             
+    ##  4          138134                       82699 To Be Installed  NEW             
+    ##  5          138135                       82696 <NA>             NEW             
+    ##  6          138136                       64417 <NA>             NEW             
+    ##  7          138137                       83293 <NA>             NEW             
+    ##  8          138138                          NA <NA>             NEW             
+    ##  9          138139                       64419 <NA>             NEW             
+    ## 10          138140                       83294 <NA>             NEW             
+    ## 11          138141                       82702 <NA>             NEW             
+    ## 12          138142                          NA <NA>             NEW             
+    ## 13          138143                       64420 <NA>             NEW             
+    ## 14          138144                          NA <NA>             NEW             
+    ## 15          138145                          NA <NA>             NEW             
+    ## 16          138146                          NA <NA>             NEW             
+    ## 17          138147                          NA <NA>             NEW             
+    ## 18          138148                          NA <NA>             NEW             
+    ## 19          138149                          NA <NA>             NEW             
+    ## 20          138150                       82709 <NA>             NEW             
     ## # … with 110 more variables: well_class_code <chr>, well_subclass <chr>,
     ## #   licenced_status_code <chr>, intended_water_use_code <chr>,
     ## #   observation_well_number <chr>, obs_well_status_code <chr>,
