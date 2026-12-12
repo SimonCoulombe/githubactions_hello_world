@@ -126,26 +126,26 @@ recent_wells %>%
     ## # A tibble: 20 × 114
     ##    well_tag_number identification_plate_number well_identifica… well_status_code
     ##              <dbl>                       <dbl> <chr>            <chr>           
-    ##  1          138213                       61520 CASING STICK UP  NEW             
-    ##  2          138214                       71035 CASING STICK UP  NEW             
-    ##  3          138215                       77536 CASING STICK UP  NEW             
-    ##  4          138216                       82748 <NA>             NEW             
-    ##  5          138217                       82749 <NA>             NEW             
-    ##  6          138218                       82750 <NA>             NEW             
-    ##  7          138219                       82751 <NA>             NEW             
-    ##  8          138220                       66839 <NA>             NEW             
-    ##  9          138221                       66840 <NA>             NEW             
-    ## 10          138222                       66841 <NA>             NEW             
-    ## 11          138223                       66831 <NA>             NEW             
-    ## 12          138224                       66832 <NA>             NEW             
-    ## 13          138225                       66833 <NA>             NEW             
-    ## 14          138226                       66834 <NA>             NEW             
-    ## 15          138227                       66835 <NA>             NEW             
-    ## 16          138228                       66836 <NA>             NEW             
-    ## 17          138229                       66837 <NA>             NEW             
-    ## 18          138230                       66838 <NA>             NEW             
-    ## 19          138231                       80056 <NA>             NEW             
-    ## 20          138232                       80057 <NA>             NEW             
+    ##  1          138215                       77536 CASING STICK UP  NEW             
+    ##  2          138216                       82748 <NA>             NEW             
+    ##  3          138217                       82749 <NA>             NEW             
+    ##  4          138218                       82750 <NA>             NEW             
+    ##  5          138219                       82751 <NA>             NEW             
+    ##  6          138220                       66839 <NA>             NEW             
+    ##  7          138221                       66840 <NA>             NEW             
+    ##  8          138222                       66841 <NA>             NEW             
+    ##  9          138223                       66831 <NA>             NEW             
+    ## 10          138224                       66832 <NA>             NEW             
+    ## 11          138225                       66833 <NA>             NEW             
+    ## 12          138226                       66834 <NA>             NEW             
+    ## 13          138227                       66835 <NA>             NEW             
+    ## 14          138228                       66836 <NA>             NEW             
+    ## 15          138229                       66837 <NA>             NEW             
+    ## 16          138230                       66838 <NA>             NEW             
+    ## 17          138231                       80056 <NA>             NEW             
+    ## 18          138232                       80057 <NA>             NEW             
+    ## 19          138233                       82755 <NA>             NEW             
+    ## 20          138234                       82756 <NA>             NEW             
     ## # … with 110 more variables: well_class_code <chr>, well_subclass <chr>,
     ## #   licenced_status_code <chr>, intended_water_use_code <chr>,
     ## #   observation_well_number <chr>, obs_well_status_code <chr>,
