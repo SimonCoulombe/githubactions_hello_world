@@ -126,26 +126,26 @@ recent_wells %>%
     ## # A tibble: 20 × 114
     ##    well_tag_number identification_plate_number well_identifica… well_status_code
     ##              <dbl>                       <dbl> <chr>            <chr>           
-    ##  1          138274                       77501 CASING STICK UP  NEW             
-    ##  2          138275                       76246 CASING STICK UP  NEW             
-    ##  3          138276                       82795 <NA>             NEW             
-    ##  4          138277                       82797 <NA>             NEW             
-    ##  5          138278                       82798 <NA>             NEW             
-    ##  6          138279                       82799 <NA>             NEW             
-    ##  7          138280                       82800 To Be Installed  NEW             
-    ##  8          138281                       82801 To Be Installed  NEW             
-    ##  9          138282                       80070 <NA>             NEW             
-    ## 10          138283                       82802 To Be Installed  NEW             
-    ## 11          138284                       82809 <NA>             NEW             
-    ## 12          138285                       82810 <NA>             NEW             
-    ## 13          138286                       82803 To Be Installed  NEW             
-    ## 14          138287                       82804 To Be Installed  NEW             
-    ## 15          138288                       82805 To Be Installed  NEW             
-    ## 16          138289                       82806 To Be Installed  NEW             
-    ## 17          138290                       82812 To Be Installed  NEW             
-    ## 18          138291                       76033 casing           NEW             
-    ## 19          138292                       73982 casing           NEW             
-    ## 20          138293                       74000 casing           NEW             
+    ##  1          138286                       82803 To Be Installed  NEW             
+    ##  2          138287                       82804 To Be Installed  NEW             
+    ##  3          138288                       82805 To Be Installed  NEW             
+    ##  4          138289                       82806 To Be Installed  NEW             
+    ##  5          138290                       82812 To Be Installed  NEW             
+    ##  6          138291                       76033 casing           NEW             
+    ##  7          138292                       73982 casing           NEW             
+    ##  8          138293                       74000 casing           NEW             
+    ##  9          138295                       82814 <NA>             NEW             
+    ## 10          138296                       82815 To be Installed  NEW             
+    ## 11          138297                       82816 To Be Installed  NEW             
+    ## 12          138298                       82817 To Be Installed  NEW             
+    ## 13          138299                       82823 <NA>             NEW             
+    ## 14          138300                       82824 To Be Installed  NEW             
+    ## 15          138301                       82826 <NA>             NEW             
+    ## 16          138302                       82827 <NA>             NEW             
+    ## 17          138303                       82828 <NA>             NEW             
+    ## 18          138304                       77344 Stickup          NEW             
+    ## 19          138305                       82831 <NA>             NEW             
+    ## 20          138306                       82832 <NA>             NEW             
     ## # … with 110 more variables: well_class_code <chr>, well_subclass <chr>,
     ## #   licenced_status_code <chr>, intended_water_use_code <chr>,
     ## #   observation_well_number <chr>, obs_well_status_code <chr>,
